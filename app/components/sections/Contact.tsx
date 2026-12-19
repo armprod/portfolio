@@ -26,8 +26,10 @@ export default function Contact() {
       className="max-w-5xl mx-auto w-full py-16 scroll-mt-16"
     >
       <h2 className="text-2xl md:text-3xl font-bold text-slate-900 dark:text-slate-100 mb-8 flex items-center gap-3">
-        <span className="text-[#CC8500]">05.</span>{" "}
-        {t("Get In Touch", "Kontaktujte mě")}
+        <div className="flex items-center gap-3.5">
+          <span className="h-6 w-1 shrink-0 rounded-full bg-[#CC8500]" />
+          <span>{t("Get In Touch", "Kontaktujte mě")}</span>
+        </div>
       </h2>
 
       <div className="group bg-white dark:bg-[#181818] border border-slate-200 dark:border-slate-800 rounded-xl overflow-hidden flex flex-col p-8 md:p-12 text-center transition-all duration-300 hover:scale-[1.02] hover:border-[#CC8500]/50 hover:shadow-xl hover:shadow-[#CC8500]/5">

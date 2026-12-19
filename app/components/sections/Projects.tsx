@@ -81,7 +81,10 @@ export default function Projects() {
       className="max-w-5xl mx-auto w-full py-16 scroll-mt-16"
     >
       <h2 className="text-2xl md:text-3xl font-bold text-slate-900 dark:text-slate-100 mb-8 flex items-center gap-3">
-        <span className="text-[#CC8500]">03.</span> {t("Projects", "Projekty")}
+        <div className="flex items-center gap-3.5">
+          <span className="h-6 w-1 shrink-0 rounded-full bg-[#CC8500]" />
+          <span>{t("Projects", "Projekty")}</span>
+        </div>
       </h2>
 
       {/* Finished Projects */}
@@ -109,12 +112,13 @@ export default function Projects() {
           WiP
         </span>
       </h3>
+      {/* Amber */}
       <div className="group bg-white dark:bg-[#181818] border border-slate-200 dark:border-slate-800 rounded-xl overflow-hidden flex flex-col justify-between transition-all duration-300 hover:scale-[1.02] hover:border-[#CC8500] hover:shadow-xl hover:shadow-[#CC8500]/10">
         <div className="bg-slate-50/50 dark:bg-[#181818]/60 border border-slate-200 dark:border-slate-800/80 border-dashed rounded-xl p-6 flex flex-col justify-between">
           <div>
             <div className="flex justify-between items-start mb-2">
               <h4 className="text-xl font-bold text-slate-900 dark:text-slate-100 mb-2 group-hover:text-[#CC8500] transition-colors">
-                Armprod Notepad
+                Amber
               </h4>
               <span className="text-xs text-amber-500 bg-amber-500/10 px-2 py-1 rounded">
                 {t("Currently in Development", "Právě ve vývoji")}
@@ -140,6 +144,42 @@ export default function Projects() {
           </div>
           <div className="text-xs text-slate-500">
             {t("Link to GitHub after release", "Odkaz na GitHub po vydání")}
+          </div>
+        </div>
+      </div>
+
+      {/* Tipni si */}
+      <div className="mt-4 group bg-white dark:bg-[#181818] border border-slate-200 dark:border-slate-800 rounded-xl overflow-hidden flex flex-col justify-between transition-all duration-300 hover:scale-[1.02] hover:border-[#CC8500] hover:shadow-xl hover:shadow-[#CC8500]/10">
+        <div className="bg-slate-50/50 dark:bg-[#181818]/60 border border-slate-200 dark:border-slate-800/80 border-dashed rounded-xl p-6 flex flex-col justify-between">
+          <div>
+            <div className="flex justify-between items-start mb-2">
+              <h4 className="text-xl font-bold text-slate-900 dark:text-slate-100 mb-2 group-hover:text-[#CC8500] transition-colors">
+                Tipni si!
+              </h4>
+              <span className="text-xs text-amber-500 bg-amber-500/10 px-2 py-1 rounded">
+                {t("Currently in Development", "Právě ve vývoji")}
+              </span>
+            </div>
+            <p className="text-slate-600 dark:text-slate-400 text-sm mb-4 leading-relaxed">
+              {t(
+                "A daily browser-based mini-game inspired by the international fermi.gg, based on Fermi estimates",
+                "Denní minihra v prohlížeči inspirovaná zahraničním fermi.gg založená na fermiho odhadech",
+              )}
+            </p>
+            <div className="flex flex-wrap gap-2 mb-6">
+              <span className="text-xs bg-slate-100 dark:bg-[#252525] text-amber-600 dark:text-amber-500/80 px-2.5 py-1 rounded">
+                ???
+              </span>
+              <span className="text-xs bg-slate-100 dark:bg-[#252525] text-amber-600 dark:text-amber-500/80 px-2.5 py-1 rounded">
+                ???
+              </span>
+              <span className="text-xs bg-slate-100 dark:bg-[#252525] text-amber-600 dark:text-amber-500/80 px-2.5 py-1 rounded">
+                ???
+              </span>
+            </div>
+          </div>
+          <div className="text-xs text-slate-500">
+            {t("URl link & Link to GitHub after release", "Odkaz na stránku & Odkaz na GitHub po vydání")}
           </div>
         </div>
       </div>

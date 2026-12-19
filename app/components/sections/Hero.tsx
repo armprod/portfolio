@@ -26,8 +26,8 @@ export default function Hero() {
       <div className="text-slate-600 dark:text-slate-400 text-lg md:text-xl max-w-2xl mb-8 leading-relaxed">
         <p>
           {t(
-            "AI Prompt Engineering | Full Stack Developer | Studying at an IT School | Self-Education",
-            "AI Prompt Engineering | Full Stack Developer | Studium na IT škole | Samostatné vzdělávání",
+            "AI Prompt Engineering | Full Stack Developer | IT Student | Self-taught",
+            "AI Prompt Engineering | Full Stack Vývojář | IT Student | Samouk",
           )}
         </p>
       </div>
